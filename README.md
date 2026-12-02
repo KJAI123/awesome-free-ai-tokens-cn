@@ -9,6 +9,7 @@
 
 ## 核验方法
 
+- 接入前打开[免费 AI API 额度对比](https://tokenmost.com/free-ai-api.html?utm_source=github_readme&utm_medium=readme&utm_campaign=free_ai_quota&utm_content=cn_quota_comparison)，按 Token、请求次数等原始单位查看适用模型、账号条件和刷新周期。选定平台后，可进入详情打开官方规则核对。
 - [免费 AI 额度怎么核验：到账、积分、模型用量分开看](guides/verify-ai-credit-offers.md)（2026-11-23）——含带日期的 TRAE 规则与 NVIDIA 历史调用案例。
 
 ## 🏃 长期免费 / 每日刷新（最值得关注）
