@@ -42,6 +42,7 @@
 | 腾讯 WorkBuddy | 公测送 5000 Credits + 免费版每月积分（混元系模型限免中） | [cloud.tencent.com/product/workbuddy](https://cloud.tencent.com/product/workbuddy) |
 | 阶跃星辰 | 新用户最高 75 天免费（99 元 Flash Plus 套餐：注册 30 天 + 登录/首调/邀请叠加） | [stepfun.com](https://www.stepfun.com) |
 | GitHub Student Pack | Copilot 学生权益 + Azure $100/年（年年可续）⚠️ Copilot 新学生注册暂缓中 | [education.github.com/pack](https://education.github.com/pack) |
+| BuildItOmi Arka API | 注册送 1000 万 Token（每个账号一次），无需绑卡；模型 Arka 1.3 Max，26 万上下文，OpenAI 兼容（2027-01-01 核实） | [arka.builditomi.com/keys](https://arka.builditomi.com/keys) |
 
 ## ☁️ 免费云服务器 / GPU / Agent 沙盒
 
